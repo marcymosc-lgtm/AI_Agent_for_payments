@@ -1,0 +1,31 @@
+# ─── Segreti: MAI committare ───────────────────────────────
+.env
+.env.*
+*API_KEY*
+*secret*
+*SECRET*
+.streamlit/secrets.toml
+
+# ─── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ─── Artefatti di build / runtime ─────────────────────────
+*.bak
+products.json.bak
+image_cache.json
+unsplash_cache.json
+*.log
+
+# ─── Claude Code (impostazioni locali) ────────────────────
+.claude/settings.local.json
+
+# ─── Junk accidentale ─────────────────────────────────────
+{agent,integrations,models,ui}/
+
+# ─── OS ────────────────────────────────────────────────────
+Thumbs.db
+.DS_Store

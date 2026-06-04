@@ -1,7 +1,11 @@
 # ─── Segreti: MAI committare ───────────────────────────────
 .env
 .env.*
+# eccezione: il template SENZA chiavi reali va versionato
+!.env.example
 *API_KEY*
+*API_K*
+*.key
 *secret*
 *SECRET*
 .streamlit/secrets.toml
@@ -29,3 +33,9 @@ unsplash_cache.json
 # ─── OS ────────────────────────────────────────────────────
 Thumbs.db
 .DS_Store
+
+# ─── Video editing (artefatti, non versionare) ────────────
+*.mp4
+*.mov
+*.mkv
+video_work/

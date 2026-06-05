@@ -102,9 +102,7 @@ Il ranking è multi-criterio con pesi configurabili:
 | Numero carta | Risultato |
 |---|---|
 | 4242 4242 4242 4242 | ✅ Pagamento riuscito |
-| 4000 0000 0000 9995 | ❌ Carta rifiutata |
-| 4000 0025 0000 3155 | 🔐 Richiede 3D Secure |
-
+| 
 Data scadenza: qualsiasi data futura · CVC: qualsiasi 3 cifre
 
 ## Roadmap Livello 3
